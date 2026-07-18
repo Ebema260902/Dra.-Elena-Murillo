@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elena Murillo — Medicina Integral · Escazú</title>
+<meta name="description" content="Membresías de bienestar y medicina integral de la Dra. Elena Murillo en Escazú, Costa Rica. Longevidad celular, nutrición funcional, gestión del estrés y diagnóstico de precisión.">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Tailwind CSS (CDN / Play) -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- AOS — Animate On Scroll -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          green:      '#3BBD8C',
+          greenLight: '#66CA70',
+          teal:       '#00AEB7',
+          orange:     '#FF4D00',
+          ink:        '#364151',
+          inkSoft:    '#6B7A89',
+          mint:       '#F2FAF8',
+          line:       '#E3EEEB',
+        },
+        fontFamily: {
+          display: ['"Poppins"', 'sans-serif'],
+          sans:    ['"Inter"', 'sans-serif'],
+        },
+        borderRadius: {
+          blob: '42% 58% 63% 37% / 41% 45% 55% 59%',
+        },
+      },
+    },
+  };
+</script>
+
+<style>
+  html { scroll-behavior: smooth; }
+  ::selection { background: #FF4D00; color: #fff; }
+
+  ::-webkit-scrollbar { width: 10px; }
+  ::-webkit-scrollbar-track { background: #F2FAF8; }
+  ::-webkit-scrollbar-thumb { background: #66CA70; border-radius: 999px; }
+  ::-webkit-scrollbar-thumb:hover { background: #3BBD8C; }
+
+  a:focus-visible, button:focus-visible {
+    outline: 2px solid #FF4D00;
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  .hero-gradient {
+    background: linear-gradient(115deg, #3BBD8C 0%, #66CA70 60%, #7FD37E 100%);
+  }
+
+  .card-hover {
+    transition: transform 450ms cubic-bezier(0.16, 1, 0.3, 1),
+                box-shadow 450ms cubic-bezier(0.16, 1, 0.3, 1),
+                border-color 350ms ease-out,
+                background-color 350ms ease-out;
+  }
+
+  .chip {
+    transition: transform 300ms ease-out, box-shadow 300ms ease-out, background-color 300ms ease-out;
+  }
+
+  .marquee-track { animation: marquee 30s linear infinite; }
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .marquee-track { animation: none; }
+    * { transition-duration: 1ms !important; animation-duration: 1ms !important; }
+  }
+</style>
+</head>
+
+<body class="bg-white text-ink font-sans antialiased">
+
+<!-- ============================================================ -->
+<!-- TOP UTILITY BAR                                               -->
+<!-- ============================================================ -->
+<div class="hidden md:block bg-ink text-white/80 text-xs">
+  <div class="max-w-[1320px] mx-auto px-6 lg:px-10 h-9 flex items-center justify-between">
+    <span class="tracking-wide">Central de citas · (506) 4001-2345</span>
+    <div class="flex items-center gap-6">
+      <span>Escazú, San José, Costa Rica</span>
+      <a href="#contacto" class="text-teal hover:text-greenLight transition-colors">Escribinos por WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- NAVBAR                                                        -->
+<!-- ============================================================ -->
+<header id="navbar" class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-line transition-shadow duration-300">
+  <nav class="max-w-[1320px] mx-auto px-6 lg:px-10 h-20 flex items-center justify-between">
+    <a href="#top" class="flex items-center gap-2.5">
+      <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M17 29C17 29 4 21.4 4 12.8C4 8.5 7.4 5 11.6 5C13.9 5 16 6.1 17 7.9C18 6.1 20.1 5 22.4 5C26.6 5 30 8.5 30 12.8C30 21.4 17 29 17 29Z" fill="#3BBD8C"/>
+        <path d="M7 14.5H11L13 10L16.5 20L18.5 14.5H27" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="flex flex-col leading-none">
+        <span class="font-display font-800 font-extrabold text-lg text-ink">Elena Murillo</span>
+        <span class="text-[0.6rem] tracking-[0.2em] uppercase text-teal font-semibold">Medicina Integral</span>
+      </span>
+    </a>
+
+    <div class="hidden lg:flex items-center gap-8">
+      <a href="#filosofia" class="text-sm font-medium text-ink/80 hover:text-teal transition-colors duration-200">Filosofía</a>
+      <a href="#membresias" class="text-sm font-medium text-ink/80 hover:text-teal transition-colors duration-200">Membresías</a>
+      <a href="#servicios" class="text-sm font-medium text-ink/80 hover:text-teal transition-colors duration-200">Servicios</a>
+      <a href="#sedes" class="text-sm font-medium text-ink/80 hover:text-teal transition-colors duration-200">Sede</a>
+      <a href="#contacto" class="text-sm font-medium text-ink/80 hover:text-teal transition-colors duration-200">Contacto</a>
+    </div>
+
+    <a href="#membresias" class="hidden sm:inline-flex items-center gap-2 bg-orange text-white text-sm font-semibold px-6 py-3 rounded-full hover:bg-ink transition-colors duration-300 shadow-[0_10px_25px_-8px_rgba(255,77,0,0.55)]">
+      Afiliarme
+    </a>
+
+    <button id="menu-btn" aria-label="Abrir menú" aria-expanded="false" class="sm:hidden lg:hidden w-10 h-10 flex flex-col items-center justify-center gap-[5px]">
+      <span class="menu-bar block w-6 h-[2px] bg-ink transition-transform duration-300 rounded-full"></span>
+      <span class="menu-bar block w-6 h-[2px] bg-ink transition-transform duration-300 rounded-full"></span>
+      <span class="menu-bar block w-6 h-[2px] bg-ink transition-transform duration-300 rounded-full"></span>
+    </button>
+  </nav>
+
+  <div id="mobile-menu" class="lg:hidden max-h-0 overflow-hidden transition-all duration-500 ease-out bg-white border-b border-line">
+    <div class="flex flex-col px-6 py-6 gap-5">
+      <a href="#filosofia" class="text-base text-ink/80 hover:text-teal">Filosofía</a>
+      <a href="#membresias" class="text-base text-ink/80 hover:text-teal">Membresías</a>
+      <a href="#servicios" class="text-base text-ink/80 hover:text-teal">Servicios</a>
+      <a href="#sedes" class="text-base text-ink/80 hover:text-teal">Sede</a>
+      <a href="#contacto" class="text-base text-ink/80 hover:text-teal">Contacto</a>
+      <a href="#membresias" class="inline-flex justify-center bg-orange text-white text-sm font-semibold px-6 py-3 rounded-full">Afiliarme</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============================================================ -->
+<!-- HERO                                                          -->
+<!-- ============================================================ -->
+<section class="relative hero-gradient overflow-hidden">
+  <div class="absolute -top-24 -right-24 w-96 h-96 bg-white/10 rounded-full blur-2xl"></div>
+  <div class="absolute bottom-0 left-1/3 w-64 h-64 bg-orange/20 rounded-full blur-3xl"></div>
+
+  <div class="relative max-w-[1320px] mx-auto px-6 lg:px-10 pt-16 pb-24 md:pt-20 md:pb-32 grid grid-cols-1 lg:grid-cols-2 gap-14 items-center">
+    <div data-aos="fade-right">
+      <h1 class="font-display font-extrabold text-white text-4xl sm:text-5xl md:text-[3.4rem] leading-[1.08]">
+        Membresías de<br> Bienestar Integral
+      </h1>
+      <p class="mt-6 text-white/90 text-base md:text-lg max-w-md leading-relaxed">
+        Tu salud es nuestra prioridad. Descubrí las membresías de la Dra. Elena Murillo,
+        diseñadas para acompañarte en cada etapa de tu bienestar — en Escazú.
+      </p>
+      <div class="mt-9 flex flex-wrap items-center gap-4">
+        <a href="#membresias" class="inline-flex items-center gap-2 bg-orange text-white font-semibold px-8 py-4 rounded-full hover:bg-white hover:text-orange transition-colors duration-300 shadow-[0_15px_35px_-10px_rgba(0,0,0,0.35)]">
+          Afiliarme
+        </a>
+        <a href="#contacto" class="inline-flex items-center gap-2 text-white font-medium px-6 py-4 rounded-full border border-white/40 hover:bg-white/10 transition-colors duration-300">
+          Hablar con la Dra. Murillo
+        </a>
+      </div>
+    </div>
+
+    <div data-aos="fade-left" data-aos-delay="120" class="relative mx-auto max-w-sm lg:max-w-md">
+      <div class="absolute -inset-6 bg-white/15 rounded-blob"></div>
+      <div class="relative aspect-[4/5] rounded-blob overflow-hidden border-4 border-white/30 shadow-2xl">
+        <img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?q=80&w=900&auto=format&fit=crop"
+             alt="Familia disfrutando de un momento de bienestar en casa"
+             class="w-full h-full object-cover">
+      </div>
+      <div class="absolute -bottom-6 -left-6 bg-white rounded-2xl shadow-xl px-5 py-4 max-w-[190px]">
+        <p class="font-display font-extrabold text-2xl text-teal leading-none">+12 años</p>
+        <p class="text-xs text-inkSoft mt-1.5 leading-snug">de práctica en medicina funcional e integrativa</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WhatsApp chips row -->
+<section class="bg-white py-14 px-6 lg:px-10 border-b border-line">
+  <div class="max-w-[1320px] mx-auto">
+    <p data-aos="fade-up" class="text-center text-teal font-display font-semibold text-xl md:text-2xl mb-8">
+      Deseo saber más información sobre:
+    </p>
+    <div data-aos="fade-up" data-aos-delay="80" class="flex flex-wrap justify-center gap-3 md:gap-4">
+      <a href="#contacto" class="chip inline-flex items-center gap-2 bg-green text-white text-sm font-semibold px-5 py-3 rounded-full hover:-translate-y-1 hover:shadow-lg hover:shadow-green/30">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.6 1.4 5.1L2 22l5.1-1.3C8.5 21.5 10.2 22 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2zm5.2 14.3c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.9-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 .9-2.2.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5.2.6.8 1.9.8 2.1.1.2.1.4 0 .6-.1.2-.2.3-.3.5-.2.2-.3.3-.5.5-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1 .2-.2.4-.2.6-.1.2.1 1.5.7 1.7.8.2.1.4.2.5.3.1.2.1.9-.1 1.5z"/></svg>
+        Longevidad Celular
+      </a>
+      <a href="#contacto" class="chip inline-flex items-center gap-2 bg-green text-white text-sm font-semibold px-5 py-3 rounded-full hover:-translate-y-1 hover:shadow-lg hover:shadow-green/30">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.6 1.4 5.1L2 22l5.1-1.3C8.5 21.5 10.2 22 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2zm5.2 14.3c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.9-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 .9-2.2.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5.2.6.8 1.9.8 2.1.1.2.1.4 0 .6-.1.2-.2.3-.3.5-.2.2-.3.3-.5.5-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1 .2-.2.4-.2.6-.1.2.1 1.5.7 1.7.8.2.1.4.2.5.3.1.2.1.9-.1 1.5z"/></svg>
+        Nutrición Funcional
+      </a>
+      <a href="#contacto" class="chip inline-flex items-center gap-2 bg-green text-white text-sm font-semibold px-5 py-3 rounded-full hover:-translate-y-1 hover:shadow-lg hover:shadow-green/30">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.6 1.4 5.1L2 22l5.1-1.3C8.5 21.5 10.2 22 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2zm5.2 14.3c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.9-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 .9-2.2.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5.2.6.8 1.9.8 2.1.1.2.1.4 0 .6-.1.2-.2.3-.3.5-.2.2-.3.3-.5.5-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1 .2-.2.4-.2.6-.1.2.1 1.5.7 1.7.8.2.1.4.2.5.3.1.2.1.9-.1 1.5z"/></svg>
+        Gestión del Estrés
+      </a>
+      <a href="#contacto" class="chip inline-flex items-center gap-2 bg-green text-white text-sm font-semibold px-5 py-3 rounded-full hover:-translate-y-1 hover:shadow-lg hover:shadow-green/30">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.6 1.4 5.1L2 22l5.1-1.3C8.5 21.5 10.2 22 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2zm5.2 14.3c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.9-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 .9-2.2.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5.2.6.8 1.9.8 2.1.1.2.1.4 0 .6-.1.2-.2.3-.3.5-.2.2-.3.3-.5.5-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1 .2-.2.4-.2.6-.1.2.1 1.5.7 1.7.8.2.1.4.2.5.3.1.2.1.9-.1 1.5z"/></svg>
+        Diagnóstico de Precisión
+      </a>
+      <a href="#contacto" class="chip inline-flex items-center gap-2 bg-green text-white text-sm font-semibold px-5 py-3 rounded-full hover:-translate-y-1 hover:shadow-lg hover:shadow-green/30">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.6 1.4 5.1L2 22l5.1-1.3C8.5 21.5 10.2 22 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2zm5.2 14.3c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.9-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 .9-2.2.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5.2.6.8 1.9.8 2.1.1.2.1.4 0 .6-.1.2-.2.3-.3.5-.2.2-.3.3-.5.5-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1 .2-.2.4-.2.6-.1.2.1 1.5.7 1.7.8.2.1.4.2.5.3.1.2.1.9-.1 1.5z"/></svg>
+        Chequeo Ejecutivo
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- FILOSOFÍA / INTRO                                             -->
+<!-- ============================================================ -->
+<section id="filosofia" class="bg-mint py-24 px-6 lg:px-10">
+  <div class="max-w-[860px] mx-auto text-center">
+    <p data-aos="fade-up" class="text-xs md:text-sm tracking-[0.28em] uppercase text-green font-semibold mb-4">Filosofía</p>
+    <h2 data-aos="fade-up" data-aos-delay="60" class="font-display font-bold text-3xl md:text-4xl text-teal leading-tight mb-6">
+      Comenzá a verte y sentirte mejor
+    </h2>
+    <p data-aos="fade-up" data-aos-delay="120" class="text-inkSoft text-base md:text-lg leading-relaxed">
+      Creemos que la salud va más allá de una consulta médica. Por eso diseñamos membresías
+      pensadas para vos, con beneficios desde el primer día, atención personalizada y acceso
+      a un enfoque completo de medicina integral. Porque sentirte bien empieza por cuidarte hoy.
+    </p>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- MEMBRESÍAS                                                    -->
+<!-- ============================================================ -->
+<section id="membresias" class="bg-white py-24 px-6 lg:px-10">
+  <div class="max-w-[1320px] mx-auto">
+    <div class="text-center max-w-xl mx-auto mb-16">
+      <p data-aos="fade-up" class="text-xs md:text-sm tracking-[0.28em] uppercase text-green font-semibold mb-4">Membresías</p>
+      <h2 data-aos="fade-up" data-aos-delay="60" class="font-display font-bold text-3xl md:text-4xl text-ink leading-tight">
+        Elegí la membresía que mejor se adapte a vos
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+      <!-- Card 1 -->
+      <div data-aos="fade-up" class="card-hover group bg-white rounded-3xl border border-line overflow-hidden hover:-translate-y-2 hover:shadow-2xl hover:border-green/40">
+        <div class="p-8">
+          <span class="text-xs font-semibold tracking-wide uppercase text-inkSoft">Membresía individual</span>
+          <h3 class="font-display font-bold text-2xl text-ink mt-2 mb-1">Esencial</h3>
+          <p class="text-sm text-inkSoft mb-6">Ideal para seguimiento preventivo</p>
+          <p class="font-display font-extrabold text-3xl text-teal">¢25.000<span class="text-base font-medium text-inkSoft"> + IVA /mes</span></p>
+          <ul class="mt-6 space-y-3 text-sm text-ink/80">
+            <li class="flex gap-2"><span class="text-green font-bold">✓</span> 1 consulta mensual</li>
+            <li class="flex gap-2"><span class="text-green font-bold">✓</span> Chequeo básico de biomarcadores</li>
+            <li class="flex gap-2"><span class="text-green font-bold">✓</span> Acceso a nutrición funcional</li>
+          </ul>
+        </div>
+        <a href="#contacto" class="block text-center bg-mint text-teal font-semibold py-4 group-hover:bg-teal group-hover:text-white transition-colors duration-300">Ver detalles</a>
+      </div>
+
+      <!-- Card 2 — destacada -->
+      <div data-aos="fade-up" data-aos-delay="80" class="card-hover group bg-teal rounded-3xl overflow-hidden hover:-translate-y-3 hover:shadow-2xl relative md:-mt-4">
+        <span class="absolute top-5 right-5 bg-orange text-white text-[0.65rem] font-bold tracking-wide uppercase px-3 py-1 rounded-full">Más elegida</span>
+        <div class="p-8">
+          <span class="text-xs font-semibold tracking-wide uppercase text-white/70">Membresía individual</span>
+          <h3 class="font-display font-bold text-2xl text-white mt-2 mb-1">Integral</h3>
+          <p class="text-sm text-white/70 mb-6">Para quienes buscan longevidad activa</p>
+          <p class="font-display font-extrabold text-3xl text-white">¢42.000<span class="text-base font-medium text-white/70"> + IVA /mes</span></p>
+          <ul class="mt-6 space-y-3 text-sm text-white/90">
+            <li class="flex gap-2"><span class="text-greenLight font-bold">✓</span> 2 consultas mensuales</li>
+            <li class="flex gap-2"><span class="text-greenLight font-bold">✓</span> Panel avanzado de biomarcadores</li>
+            <li class="flex gap-2"><span class="text-greenLight font-bold">✓</span> Plan de nutrición + gestión del estrés</li>
+            <li class="flex gap-2"><span class="text-greenLight font-bold">✓</span> WhatsApp directo con la Dra. Murillo</li>
+          </ul>
+        </div>
+        <a href="#contacto" class="block text-center bg-orange text-white font-semibold py-4 group-hover:bg-white group-hover:text-orange transition-colors duration-300">Ver detalles</a>
+      </div>
+
+      <!-- Card 3 -->
+      <div data-aos="fade-up" data-aos-delay="160" class="card-hover group bg-white rounded-3xl border border-line overflow-hidden hover:-translate-y-2 hover:shadow-2xl hover:border-green/40">
+        <div class="p-8">
+          <span class="text-xs font-semibold tracking-wide uppercase text-inkSoft">Membresía grupal</span>
+          <h3 class="font-display font-bold text-2xl text-ink mt-2 mb-1">Familiar</h3>
+          <p class="text-sm text-inkSoft mb-6">Incluye hasta 4 miembros</p>
+          <p class="font-display font-extrabold text-3xl text-teal">¢98.000<span class="text-base font-medium text-inkSoft"> + IVA /mes</span></p>
+          <ul class="mt-6 space-y-3 text-sm text-ink/80">
+            <li class="flex gap-2"><span class="text-green font-bold">✓</span> Beneficios esenciales para 4 personas</li>
+            <li class="flex gap-2"><span class="text-green font-bold">✓</span> Chequeo anual familiar</li>
+            <li class="flex gap-2"><span class="text-green font-bold">✓</span> Descuentos en laboratorio a domicilio</li>
+          </ul>
+        </div>
+        <a href="#contacto" class="block text-center bg-mint text-teal font-semibold py-4 group-hover:bg-teal group-hover:text-white transition-colors duration-300">Ver detalles</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- LABORATORIO A DOMICILIO                                       -->
+<!-- ============================================================ -->
+<section class="bg-mint py-24 px-6 lg:px-10">
+  <div class="max-w-[1320px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-10">
+
+    <div data-aos="fade-up" class="card-hover bg-white rounded-3xl border border-line p-10 hover:-translate-y-2 hover:shadow-xl hover:border-green/40">
+      <div class="w-14 h-14 rounded-2xl bg-green/10 flex items-center justify-center mb-6">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#3BBD8C" stroke-width="1.8"><path d="M9 3h6l1 4H8l1-4z"/><path d="M6 7h12l1 12a2 2 0 01-2 2H7a2 2 0 01-2-2L6 7z"/><path d="M9 12h6M9 16h4"/></svg>
+      </div>
+      <h3 class="font-display font-bold text-2xl text-ink mb-3">Paneles de laboratorio de precisión</h3>
+      <p class="text-inkSoft leading-relaxed mb-6">Paquetes diseñados para ver lo que un chequeo estándar no mide: inflamación, hormonas, mitocondria y más.</p>
+      <a href="#servicios" class="inline-flex items-center gap-2 text-teal font-semibold hover:gap-3 transition-all duration-300">Descubrilos aquí →</a>
+    </div>
+
+    <div data-aos="fade-up" data-aos-delay="100" class="card-hover bg-white rounded-3xl border border-line p-10 hover:-translate-y-2 hover:shadow-xl hover:border-green/40">
+      <div class="w-14 h-14 rounded-2xl bg-teal/10 flex items-center justify-center mb-6">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#00AEB7" stroke-width="1.8"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/></svg>
+      </div>
+      <h3 class="font-display font-bold text-2xl text-ink mb-3">Toma de muestras a domicilio en Escazú</h3>
+      <p class="text-inkSoft leading-relaxed mb-6">Agendá tu toma de muestras fácil, rápida y sin filas, con atención profesional y servicio a domicilio gratis.</p>
+      <a href="#contacto" class="inline-flex items-center gap-2 text-teal font-semibold hover:gap-3 transition-all duration-300">Agendar toma de muestras →</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SERVICIOS                                                     -->
+<!-- ============================================================ -->
+<section id="servicios" class="bg-white py-24 px-6 lg:px-10">
+  <div class="max-w-[1320px] mx-auto">
+    <div class="text-center max-w-xl mx-auto mb-16">
+      <p data-aos="fade-up" class="text-xs md:text-sm tracking-[0.28em] uppercase text-green font-semibold mb-4">Servicios</p>
+      <h2 data-aos="fade-up" data-aos-delay="60" class="font-display font-bold text-3xl md:text-4xl text-ink leading-tight">
+        Todo lo que incluyen nuestras membresías
+      </h2>
+      <p data-aos="fade-up" data-aos-delay="100" class="text-inkSoft mt-4">Desde longevidad celular hasta monitoreo preventivo, más opciones para cuidar tu bienestar.</p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+      <div data-aos="fade-up" class="card-hover group bg-mint rounded-2xl p-7 hover:-translate-y-2 hover:shadow-xl hover:bg-white hover:border hover:border-green/30">
+        <div class="w-12 h-12 rounded-xl bg-green flex items-center justify-center mb-5 group-hover:scale-110 transition-transform duration-300">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0112 6a5.5 5.5 0 019.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-lg text-ink mb-2">Longevidad Celular</h3>
+        <p class="text-sm text-inkSoft leading-relaxed">Biomarcadores de envejecimiento y salud mitocondrial.</p>
+      </div>
+
+      <div data-aos="fade-up" data-aos-delay="60" class="card-hover group bg-mint rounded-2xl p-7 hover:-translate-y-2 hover:shadow-xl hover:bg-white hover:border hover:border-green/30">
+        <div class="w-12 h-12 rounded-xl bg-teal flex items-center justify-center mb-5 group-hover:scale-110 transition-transform duration-300">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8"><path d="M12 2s4 3 4 8-4 8-4 8-4-3-4-8 4-8 4-8z"/><path d="M6 14c0 4 2.7 6 6 8 3.3-2 6-4 6-8"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-lg text-ink mb-2">Nutrición Funcional</h3>
+        <p class="text-sm text-inkSoft leading-relaxed">Planes construidos sobre su bioquímica individual.</p>
+      </div>
+
+      <div data-aos="fade-up" data-aos-delay="120" class="card-hover group bg-mint rounded-2xl p-7 hover:-translate-y-2 hover:shadow-xl hover:bg-white hover:border hover:border-green/30">
+        <div class="w-12 h-12 rounded-xl bg-orange flex items-center justify-center mb-5 group-hover:scale-110 transition-transform duration-300">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8"><path d="M3 12h4l2-8 4 16 2-8h6"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-lg text-ink mb-2">Gestión del Estrés</h3>
+        <p class="text-sm text-inkSoft leading-relaxed">Regulación del sistema nervioso con biofeedback clínico.</p>
+      </div>
+
+      <div data-aos="fade-up" data-aos-delay="180" class="card-hover group bg-mint rounded-2xl p-7 hover:-translate-y-2 hover:shadow-xl hover:bg-white hover:border hover:border-green/30">
+        <div class="w-12 h-12 rounded-xl bg-green flex items-center justify-center mb-5 group-hover:scale-110 transition-transform duration-300">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-lg text-ink mb-2">Diagnóstico de Precisión</h3>
+        <p class="text-sm text-inkSoft leading-relaxed">Paneles avanzados que un chequeo estándar no mide.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- CON ELENA MURILLO CUIDARTE ES MÁS FÁCIL                       -->
+<!-- ============================================================ -->
+<section class="hero-gradient relative overflow-hidden py-24 px-6 lg:px-10">
+  <div class="absolute -bottom-20 -left-20 w-80 h-80 bg-white/10 rounded-full blur-2xl"></div>
+  <div class="relative max-w-[900px] mx-auto text-center">
+    <h2 data-aos="fade-up" class="font-display font-extrabold text-3xl md:text-4xl text-white leading-tight mb-6">
+      Con Elena Murillo, cuidarte es más fácil
+    </h2>
+    <p data-aos="fade-up" data-aos-delay="80" class="text-white/90 text-base md:text-lg leading-relaxed max-w-2xl mx-auto mb-10">
+      Nuestras membresías están pensadas para ajustarse a tus necesidades y presupuesto.
+      El cuidado de tu salud nunca estuvo tan cerca. Elegí la que mejor se adapte a vos
+      y disfrutá de beneficios desde el primer día.
+    </p>
+    <a href="#membresias" data-aos="fade-up" data-aos-delay="140" class="inline-flex items-center gap-2 bg-orange text-white font-semibold px-9 py-4 rounded-full hover:bg-white hover:text-orange transition-colors duration-300 shadow-[0_15px_35px_-10px_rgba(0,0,0,0.35)]">
+      Afiliarme
+    </a>
+
+    <div data-aos="fade-up" data-aos-delay="200" class="grid grid-cols-3 gap-6 mt-16 max-w-lg mx-auto">
+      <div>
+        <p class="font-display font-extrabold text-3xl text-white">+12</p>
+        <p class="text-xs text-white/70 mt-1">años de experiencia</p>
+      </div>
+      <div>
+        <p class="font-display font-extrabold text-3xl text-white">90 min</p>
+        <p class="text-xs text-white/70 mt-1">primera consulta</p>
+      </div>
+      <div>
+        <p class="font-display font-extrabold text-3xl text-white">100%</p>
+        <p class="text-xs text-white/70 mt-1">enfoque personalizado</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SEDES                                                         -->
+<!-- ============================================================ -->
+<section id="sedes" class="bg-white py-24 px-6 lg:px-10">
+  <div class="max-w-[1320px] mx-auto">
+    <div class="text-center max-w-xl mx-auto mb-14">
+      <p data-aos="fade-up" class="text-xs md:text-sm tracking-[0.28em] uppercase text-green font-semibold mb-4">Sede</p>
+      <h2 data-aos="fade-up" data-aos-delay="60" class="font-display font-bold text-3xl md:text-4xl text-ink leading-tight">
+        Elena Murillo está en Escazú, lista para atenderte
+      </h2>
+    </div>
+
+    <div data-aos="fade-up" data-aos-delay="100" class="grid grid-cols-1 md:grid-cols-2 gap-0 rounded-3xl overflow-hidden border border-line shadow-xl max-w-4xl mx-auto">
+      <div class="p-10 flex flex-col justify-center">
+        <span class="text-xs font-semibold tracking-wide uppercase text-teal mb-3">Sede principal</span>
+        <h3 class="font-display font-bold text-2xl text-ink mb-4">Escazú, San José</h3>
+        <ul class="space-y-3 text-sm text-inkSoft">
+          <li class="flex gap-3"><span class="text-green">📍</span> Trejos Montealegre, Escazú</li>
+          <li class="flex gap-3"><span class="text-green">🕒</span> Lunes a viernes, 8:00 – 17:00</li>
+          <li class="flex gap-3"><span class="text-green">📞</span> (506) 4001-2345</li>
+        </ul>
+        <a href="#contacto" class="inline-flex items-center gap-2 text-teal font-semibold mt-6 hover:gap-3 transition-all duration-300">Ver cómo llegar →</a>
+      </div>
+      <div class="relative min-h-[220px] hero-gradient flex items-center justify-center">
+        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.4">
+          <path d="M12 22s7-7.5 7-13a7 7 0 10-14 0c0 5.5 7 13 7 13z"/>
+          <circle cx="12" cy="9" r="2.6"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- CONTACTO                                                      -->
+<!-- ============================================================ -->
+<section id="contacto" class="bg-mint py-24 px-6 lg:px-10">
+  <div class="max-w-[760px] mx-auto text-center">
+    <p data-aos="fade-up" class="text-xs md:text-sm tracking-[0.28em] uppercase text-green font-semibold mb-4">Contacto</p>
+    <h2 data-aos="fade-up" data-aos-delay="60" class="font-display font-bold text-3xl md:text-4xl text-ink leading-tight mb-6">
+      ¿Tenés dudas sobre tu membresía?
+    </h2>
+    <p data-aos="fade-up" data-aos-delay="100" class="text-inkSoft leading-relaxed mb-10">
+      Escribinos por WhatsApp o contactanos directamente. El equipo de la Dra. Murillo
+      estará feliz de guiarte.
+    </p>
+    <a href="https://wa.me/50640012345" data-aos="fade-up" data-aos-delay="140" class="inline-flex items-center gap-3 bg-green text-white font-semibold px-9 py-4 rounded-full hover:bg-teal transition-colors duration-300 shadow-[0_15px_35px_-10px_rgba(59,189,140,0.5)]">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.6 1.4 5.1L2 22l5.1-1.3C8.5 21.5 10.2 22 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
+      Contactanos por WhatsApp
+    </a>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================================ -->
+<!-- FOOTER                                                        -->
+<!-- ============================================================ -->
+<footer class="bg-ink text-white/70 px-6 lg:px-10 py-16">
+  <div class="max-w-[1320px] mx-auto">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-10 mb-14">
+      <div>
+        <div class="flex items-center gap-2 mb-4">
+          <svg width="28" height="28" viewBox="0 0 34 34" fill="none"><path d="M17 29C17 29 4 21.4 4 12.8C4 8.5 7.4 5 11.6 5C13.9 5 16 6.1 17 7.9C18 6.1 20.1 5 22.4 5C26.6 5 30 8.5 30 12.8C30 21.4 17 29 17 29Z" fill="#66CA70"/></svg>
+          <span class="font-display font-bold text-white">Elena Murillo</span>
+        </div>
+        <p class="text-sm">Medicina integral en Escazú, Costa Rica.</p>
+      </div>
+      <div>
+        <p class="text-xs tracking-[0.2em] uppercase text-white/40 mb-4">Contacto</p>
+        <p class="text-sm mb-1">contacto@elenamurillo-medicina.example</p>
+        <p class="text-sm">+506 4001-2345</p>
+      </div>
+      <div>
+        <p class="text-xs tracking-[0.2em] uppercase text-white/40 mb-4">Ubicación</p>
+        <p class="text-sm mb-1">Trejos Montealegre</p>
+        <p class="text-sm">Escazú, San José</p>
+      </div>
+      <div>
+        <p class="text-xs tracking-[0.2em] uppercase text-white/40 mb-4">Horario</p>
+        <p class="text-sm mb-1">Lunes a viernes</p>
+        <p class="text-sm">8:00 — 17:00</p>
+      </div>
+    </div>
+    <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between gap-4 text-xs text-white/40">
+      <p>Consultorio ficticio — proyecto conceptual de portafolio.</p>
+      <p>© 2026 Elena Murillo · Medicina Integral. Escazú, Costa Rica.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================================================ -->
+<!-- SCRIPTS                                                       -->
+<!-- ============================================================ -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  AOS.init({
+    duration: 700,
+    easing: 'ease-out-cubic',
+    once: true,
+    offset: 50,
+    disable: reduceMotion,
+  });
+
+  const navbar = document.getElementById('navbar');
+  const onScrollNav = () => {
+    if (window.scrollY > 12) {
+      navbar.classList.add('shadow-[0_4px_20px_-8px_rgba(0,0,0,0.12)]');
+    } else {
+      navbar.classList.remove('shadow-[0_4px_20px_-8px_rgba(0,0,0,0.12)]');
+    }
+  };
+  onScrollNav();
+  window.addEventListener('scroll', onScrollNav, { passive: true });
+
+  const menuBtn = document.getElementById('menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const bars = document.querySelectorAll('.menu-bar');
+  let menuOpen = false;
+  menuBtn.addEventListener('click', () => {
+    menuOpen = !menuOpen;
+    menuBtn.setAttribute('aria-expanded', String(menuOpen));
+    if (menuOpen) {
+      mobileMenu.style.maxHeight = mobileMenu.scrollHeight + 'px';
+      bars[0].style.transform = 'translateY(7px) rotate(45deg)';
+      bars[1].style.opacity = '0';
+      bars[2].style.transform = 'translateY(-7px) rotate(-45deg)';
+    } else {
+      mobileMenu.style.maxHeight = '0px';
+      bars[0].style.transform = 'none';
+      bars[1].style.opacity = '1';
+      bars[2].style.transform = 'none';
+    }
+  });
+  mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    menuOpen = false;
+    menuBtn.setAttribute('aria-expanded', 'false');
+    mobileMenu.style.maxHeight = '0px';
+    bars[0].style.transform = 'none';
+    bars[1].style.opacity = '1';
+    bars[2].style.transform = 'none';
+  }));
+</script>
+
+</body>
+</html>
